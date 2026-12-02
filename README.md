@@ -19,7 +19,6 @@
 | ![Primal](img/primal_logo.png) | ![Tal'darim](img/taldarim_logo.png) | ![Infested](img/infested_logo.png) |
 | Primal | Tal'darim | Infested |
 
-> Гифки геймплея в репо нет. Если снимете прохождение — положите в `docs/demo.gif` и добавьте сюда.
 
 ## Стек
 
